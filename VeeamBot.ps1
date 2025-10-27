@@ -1,9 +1,9 @@
 Function Send-Telegram {
 Param([Parameter(Mandatory=$true)][String]$Message)
 # Заполнить токен бота
-$Telegramtoken = "8213431191:AAH1aIHG3QtkfvUtINDmGyHKtl0-EwLGXlQ"
+$Telegramtoken = "YOUR_BOT_TOKEN_HERE"
 # Заполнить ID группы или чата
-$Telegramchatid = "-1003184730317"
+$Telegramchatid = "YOUR_CHAT_ID_HERE"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $Response = Invoke-RestMethod -Uri "https://api.telegram.org/bot$($Telegramtoken)/sendMessage?chat_id=$($Telegramchatid)&text=$($Message)"
 }
