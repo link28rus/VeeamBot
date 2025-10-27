@@ -1,0 +1,24 @@
+# Логи
+*.log
+
+# Временные файлы PowerShell
+*.ps1~
+*.swp
+*.tmp
+
+# Конфигурационные файлы с секретами
+*_config.ps1
+secrets.ps1
+
+# Файлы Windows
+Thumbs.db
+Desktop.ini
+
+# Резервные копии
+*.bak
+*.backup
+
+# Тестовые файлы
+*_test.ps1
+test_*.ps1
+
